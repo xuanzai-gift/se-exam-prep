@@ -1,5 +1,5 @@
 // Offline-first Service Worker for ColorOS PWA & 5G font/asset caching
-const CACHE_NAME = 'se-exam-prep-pwa-v9';
+const CACHE_NAME = 'se-exam-prep-pwa-v10';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
